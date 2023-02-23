@@ -1,5 +1,5 @@
 # Automation Job
-This job is called by the *controller* to either create a new Automatio or destroy an existing Automation. The *controller* passes on an *infra-config* which contains all the credentials and endpoints that are needed to create an Automation.
+This job is called by the *controller* to either create a new Automation or destroy an existing Automation. The *controller* passes on an *infra-config* which contains all the credentials and endpoints that are needed to create an Automation.
 
 ## `deploy()`
 This function is the entry-point for creating and deploying a new Automation.
