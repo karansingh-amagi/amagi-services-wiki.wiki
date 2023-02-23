@@ -43,3 +43,5 @@ This function is the entry-point for creating and deploying a new Automation.
      - domain.key
      - values.yaml
      </details>
+   * `automation-blip-db-secret` is created
+   * `automation-redis-secret` is created
